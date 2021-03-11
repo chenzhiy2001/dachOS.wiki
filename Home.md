@@ -1,2 +1,2 @@
 为了方便更新以及同步到Gitee，wiki已经移动到了[代码仓库](https://github.com/chenzhiy2001/dachOS/blob/main/doc/wiki/Home.md)
-很奇怪，github只有wiki里才支持[[]]作为链接（Gitee的wiki不支持，而且尝试了gitee的手动同步，文件夹里的pdf都没同步过去），在代码仓库里预览.md文件是不支持[[]]链接跳转的。所以有看到[[]]的话，把它改成\[]()把。
+很奇怪，github只有wiki里才支持\[[]]作为链接（Gitee的wiki不支持，而且尝试了gitee的手动同步，文件夹里的pdf都没同步过去），在代码仓库里预览.md文件是不支持[[]]链接跳转的。所以有看到[[]]的话，把它改成\[]()把。
