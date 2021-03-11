@@ -1,4 +1,4 @@
-[[wiki编辑流程]]
+[[wiki编辑流程]] 更新完记得同步到[gitee](https://gitee.com/chenzhiy2001/dachOS)上！！！
 
 gitee不支持[[]]形式的链接，如果很想直接点击链接来跳转页面的话烦请到github上查看
 
@@ -9,7 +9,6 @@ gitee不支持[[]]形式的链接，如果很想直接点击链接来跳转页�
 * 如何实现人工智能应用
 * 
 如果markdown不熟悉或者github desktop有问题，可以把修改后的版本发给@chenzhiy2001。
-
 
 
 # 当前进度
